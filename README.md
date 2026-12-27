@@ -78,8 +78,8 @@ Here are some of the programming languages, tools, and technologies I have worke
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Taunt-byte&show_icons=true&theme=dracula&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taunt-byte&layout=compact&langs_count=8&theme=dracula&hide_border=true" alt="Most Used Languages" />
+  <img height="180em" src="./profile/stats.svg" alt="GitHub Statistics" />
+  <img height="180em" src="./profile/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 ---
